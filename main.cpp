@@ -1,6 +1,7 @@
 #include <cmath>
 #include <iostream>
-#include <math.h>
+#include <windows.h>
+
 using namespace std;
 
 // Problem 11
@@ -202,4 +203,21 @@ using namespace std;
 //             }
 //         }
 //     }
+// }
+
+
+// Problem 21
+//
+// int main() {
+//     int sec;
+//
+//     cout << "Enter the number of seconds: ";
+//     cin >> sec;
+//
+//     while (sec > 0) {
+//         cout << sec << " second(s) remaining" << endl;
+//         Sleep(1000);
+//         sec--;
+//     }
+//     cout << "Stopped" << endl;
 // }
