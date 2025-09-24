@@ -221,3 +221,19 @@ using namespace std;
 //     }
 //     cout << "Stopped" << endl;
 // }
+
+
+// Problem 22
+
+int main() {
+    double km=1.609;
+    int count=10;
+    int mile=1;
+
+    cout << "Miles: " << "       Kilometers: " <<endl;
+    while (count>0) {
+        cout << mile << "              " << mile*km<< endl;
+        mile++;
+        count--;
+    }
+}
